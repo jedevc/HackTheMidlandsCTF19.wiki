@@ -82,4 +82,4 @@ $ python solution.py
 ['this file is fully encrypted using the pickled snakes method we talked about!!!', [(0, 'H'), (1, 'T'), (2, 'M'), (3, '{'), (4, '7'), (5, 'H'), (6, 'e'), (7, 'r'), (8, 'E'), (9, '5'), (10, '_'), (11, '4'), (12, '_'), (13, '5'), (14, 'n'), (15, '4'), (16, 'k'), (17, 'E'), (18, '_'), (19, '1'), (20, 'n'), (21, '_'), (22, 'm'), (23, 'y'), (24, '_'), (25, '8'), (26, '0'), (27, '0'), (28, '7'), (29, '}')]]
 ```
 
-With our array, we can read the second character of each tuple to give our flag, `HTM{7HerE5_4_5n4kE_1n_my_8007}`.
+With the list provided there, we can read the second character of each tuple to give our flag, `HTM{7HerE5_4_5n4kE_1n_my_8007}`.
