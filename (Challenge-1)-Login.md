@@ -1,6 +1,6 @@
 We get given a link to a website, that shows us a login portal.
 
-image
+![Login Screen](https://github.com/jedevc/HackTheMidlandsCTF19/raw/master/challenges/1-login-portal/solve/login.png)
 
 Looking at the hint we see a message left by Tom - "Woops! I haven't properly implemented password security yet, but you should be able to login with that secret cookie".
 
@@ -10,9 +10,9 @@ Cool! Let's try changing both of those `no` values to `yes`, and then re-encodin
 
 Once we set the `data` cookie to that value, we get this back:
 
-image
+![Call Screen](https://github.com/jedevc/HackTheMidlandsCTF19/raw/master/challenges/1-login-portal/solve/call.png)
 
-Calling this number leaves us with a recording - listening to it all the way through leaves us with a number of words.
+Calling this number leaves us with a recording (listen [here](https://github.com/jedevc/HackTheMidlandsCTF19/raw/master/challenges/1-login-portal/static/voice-service.mp3)). When we listen to it all the way through we get a number of words.
 
 - Hotel
 - Tango
