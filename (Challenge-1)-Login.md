@@ -29,4 +29,4 @@ Calling this number leaves us with a recording (listen [here](https://github.com
 
 Taking the first letter of each word, gives us the flag, `HTM{SPEEKTOME}`.
 
-*Note*: during the CTF, for some reason the above flag wasn't accepted and only took `HTMSPEEKTOME`... my bad.
+*Note*: during the CTF, for some reason the above flag wasn't accepted and only took `HTMSPEEKTOME`. My bad.
